@@ -1,5 +1,5 @@
 context:
-  version: "2.108.0"
+  version: "2.109.0"
 
 package:
   name: docling-core
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/d/docling-core/docling_core-${{ version }}.tar.gz
-  sha256: 14176b28ec993584207b3b84dcc0cbd1c6f258cf66e2621f4fcee00d3301ab2b
+  sha256: 65341f0ca97a013b23019d06f19913e266ab6b6b005f7d9c0a9d8d472b20652c
 
 build:
   number: 0
